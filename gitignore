@@ -1,0 +1,15 @@
+# Dependency directories
+node_modules/
+
+# Package lock files
+package-lock.json
+
+# Build output
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional npm cache directory
+.npm/
