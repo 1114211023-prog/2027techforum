@@ -7,9 +7,8 @@ const __dirname = path.dirname(__filename)
 
 export default defineConfig({
   root: path.resolve(__dirname, 'src'),
-  
-  
-  base: '/2027techforum/',
+
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/2027techforum/' : '/',
 
   build: {
     outDir: '../dist',
