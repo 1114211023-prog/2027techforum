@@ -4,9 +4,6 @@ node_modules/
 # Build output (deployment workflow builds and uploads dist/)
 dist/
 
-# Package manager lock file is intentionally not tracked in this repository
-package-lock.json
-
 # System files
 .DS_Store
 Thumbs.db
